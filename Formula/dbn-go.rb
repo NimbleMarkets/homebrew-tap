@@ -5,60 +5,64 @@
 class DbnGo < Formula
   desc "Golang tooling for Databento's APIs and DBN format"
   homepage "https://github.com/NimbleMarkets/dbn-go"
-  version "0.12.0"
+  version "0.13.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.12.0/dbn-go_0.12.0_darwin_amd64.tar.gz"
-      sha256 "30d5273a31e5fcf082d90b65e8640266f11aa2ca25fef45ebe82a835cb6298ab"
+      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.13.0/dbn-go_0.13.0_darwin_amd64.tar.gz"
+      sha256 "73811a2fa5f9b3aed22f339664a77cbaaa7529190243f5a2ab5a05790ddf96f9"
 
       define_method(:install) do
         bin.install "./bin/dbn-go-file"
         bin.install "./bin/dbn-go-hist"
         bin.install "./bin/dbn-go-live"
+        bin.install "./bin/dbn-go-live-server"
         bin.install "./bin/dbn-go-mcp-meta"
-        bin.install "./bin/dbn-go-slurp-docs"
         bin.install "./bin/dbn-go-tui"
+        bin.install "./bin/dbn-go-chart"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.12.0/dbn-go_0.12.0_darwin_arm64.tar.gz"
-      sha256 "cb631dc3293441dc18d927735b0da56b7279ccf7a42f5129e188f4146fd11cbf"
+      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.13.0/dbn-go_0.13.0_darwin_arm64.tar.gz"
+      sha256 "e713b7d061746b6030e28bd9a2a56feea21cb979f7b1fbae29fe0fd4ec46d088"
 
       define_method(:install) do
         bin.install "./bin/dbn-go-file"
         bin.install "./bin/dbn-go-hist"
         bin.install "./bin/dbn-go-live"
+        bin.install "./bin/dbn-go-live-server"
         bin.install "./bin/dbn-go-mcp-meta"
-        bin.install "./bin/dbn-go-slurp-docs"
         bin.install "./bin/dbn-go-tui"
+        bin.install "./bin/dbn-go-chart"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.12.0/dbn-go_0.12.0_linux_amd64.tar.gz"
-      sha256 "0440ae7a1e1ed99668dd6e63f741c62cff041997d66fb252fa3695da015f3cae"
+      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.13.0/dbn-go_0.13.0_linux_amd64.tar.gz"
+      sha256 "1b60db64f98dc4d65a0e19a24a8f21fe02315bce45c990a4c5da824904eb1d6f"
       define_method(:install) do
         bin.install "./bin/dbn-go-file"
         bin.install "./bin/dbn-go-hist"
         bin.install "./bin/dbn-go-live"
+        bin.install "./bin/dbn-go-live-server"
         bin.install "./bin/dbn-go-mcp-meta"
-        bin.install "./bin/dbn-go-slurp-docs"
         bin.install "./bin/dbn-go-tui"
+        bin.install "./bin/dbn-go-chart"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.12.0/dbn-go_0.12.0_linux_arm64.tar.gz"
-      sha256 "cabc9d3170b9afe78c2f37e102c8f0001e29903d7a40e1d75ac054334f6c5511"
+      url "https://github.com/NimbleMarkets/dbn-go/releases/download/v0.13.0/dbn-go_0.13.0_linux_arm64.tar.gz"
+      sha256 "85067b23d4f0f8f54329b93a0ebb253813320206d5b2223107b0e4ad66a67c92"
       define_method(:install) do
         bin.install "./bin/dbn-go-file"
         bin.install "./bin/dbn-go-hist"
         bin.install "./bin/dbn-go-live"
+        bin.install "./bin/dbn-go-live-server"
         bin.install "./bin/dbn-go-mcp-meta"
-        bin.install "./bin/dbn-go-slurp-docs"
         bin.install "./bin/dbn-go-tui"
+        bin.install "./bin/dbn-go-chart"
       end
     end
   end
